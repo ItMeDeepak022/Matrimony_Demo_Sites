@@ -1,0 +1,490 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+header{
+    width: 100%;
+    position: relative;
+}
+header figure{
+    width: 100%;
+}
+header figure img{
+    width: 100%;
+}
+header .btn{
+    display: flex;
+    gap:20px;
+    position: absolute;
+    top:10px;
+    right: 150px;
+}
+header .btn a{
+    color: white;
+}
+header .btn button:nth-child(1){
+    width: 100px;
+    height: 40px;
+    position: relative;
+    top: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background-color:#6d5e63;
+}
+header .btn button:nth-child(1):hover{
+    opacity:0.5;
+    transition: 2s;
+}
+header .btn button:nth-child(2):hover{
+    background-color: #31bfac;
+    opacity:0.8;
+    transition: 2s;
+}
+header .btn button:nth-child(2){
+    padding:15px 40px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+     border-radius: 10px;
+    background-color: #14534a;
+}
+
+.Banner1{
+    width: 100%;
+    background-color: #fff;
+    
+}
+.Banner1 div{
+    margin-top:15px;
+    text-align: center;
+}
+.Banner1 div a{
+    padding:15px 40px;
+    background-color:orangered;color: white;
+    border-radius: 10px;
+}
+.Banner1Mid{
+    max-width:1170px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid red; */
+}
+.Banner1Mid .Items{
+    flex-basis: 32%;
+    /* border: 1px solid red; */
+}
+.Banner1Mid .Items div p{
+    text-align: start;
+    padding: 10px;
+}
+.Banner2{
+    width: 100%;
+}
+.Banner2 h3{
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 20px;
+    color:red;
+}
+.Banner2Mid{
+    max-width :1170px;
+    margin: auto;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.Relision{
+    flex-basis: 32%;
+    /* border: 1px solid blue; */
+    background-color: #F8F8F8;
+}
+.Relision span{
+    display:block;
+    padding: 10px;
+    color: grey;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.Relision span:hover{
+    color: red;
+    transition: 2s;
+}
+.Relision p{
+    padding: 20px;
+   
+}
+.Relision .btn{
+    text-align: center;
+    padding: 10px 0px;
+    /* border: 1px solid yellow; */
+}
+.Relision .btn button{
+    padding: 10px 30px;
+    border: none;
+    background-color: #76C7C0 ;
+    border-radius: 5px;
+}
+.Relision .btn button:hover{
+    background-color:#192120ab ;
+    transition: 2s;
+}
+.Banner3{
+    width: 100%;
+}
+.Banner3Mid{
+max-width: 1170px;
+margin:50px auto;
+/* border: 1px solid red; */
+display: flex;
+justify-content: space-evenly;
+}
+
+.Banner3Mid .Item{
+     flex-basis: 32%;
+    /* border: 1px solid blue; */
+    /* box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px; */
+}
+
+.Banner3Mid .Item h3{
+    padding: 10px 0px;
+    color: grey;
+    text-align: center;
+    /* text-transform: uppercase; */
+    font-weight: bold;
+}
+.Banner3Mid .Item figure{
+     width:95%;
+    margin:5px;
+    height:200px;
+    background:url("images/blog_519.jpg")no-repeat;
+    border-radius:10px ;
+    background-size:cover;
+    /* box-shadow: 0px 0px 10px 2px #ccc; */
+    /* border: 1px solid red; */
+}
+.Banner3Mid .Item p{
+    padding: 10px;
+}
+
+.Banner3Mid .Item  .btn{
+    text-align: end;
+    padding: 10px;
+    /* border: 1px solid yellow; */
+}
+.Banner3Mid .Item  .btn button{
+    padding: 10px 30px;
+    border: none;
+    background-color: #76C7C0 ;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.Banner3Mid .Item  .btn button:hover{
+    color:white;
+    transition: 2s;
+}
+
+/* --------------------------Item2-------------------------------------------------- */
+
+.Banner3Mid .Item2{
+     flex-basis: 32%;
+    /* border: 1px solid blue; */
+    /* box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px; */
+}
+.Banner3Mid .Item2 h3{
+    padding: 10px 0px;
+    color: grey;
+    text-align: center;
+    /* text-transform: uppercase; */
+    font-weight: bold;
+}
+.Banner3Mid .Item2 figure{
+     width:95%;
+     margin:5px;
+    height:200px;
+    background:url("images/new_jersey_sm.jpg")no-repeat;
+    border-radius:10px ;
+    background-size: cover;
+    /* box-shadow: 0px 0px 10px 2px #ccc; */
+    /* border: 1px solid red; */
+}.Banner3Mid .Item2 figure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    color: white;
+    font-size: 20px;
+   padding: 10px;
+}
+
+.Banner3Mid .Item2 p{
+    padding: 10px;
+}
+
+.Banner3Mid .Item2  .btn{
+    text-align: end;
+    padding: 10px;
+    /* border: 1px solid yellow; */
+}
+.Banner3Mid .Item2  .btn button{
+    padding: 10px 30px;
+    border: none;
+    background-color: #76C7C0 ;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.Banner3Mid .Item2  .btn button:hover{
+    color:white;
+    transition: 2s;
+}
+
+
+/* --------------------------Item3-------------------------------------------------- */
+
+.Banner3Mid .Item3{
+     flex-basis: 32%;
+    /* border: 1px solid blue; */
+    /* box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px; */
+}
+.Banner3Mid .Item3 h3{
+    padding: 10px 0px;
+    color: grey;
+    text-align: center;
+    /* text-transform: uppercase; */
+    font-weight: bold;
+}
+.Banner3Mid .Item3 figure{
+    width:95%;
+    margin:5px;
+    height:200px;
+    background:url("images/How-To-Make-A-Great-Matrimo.jpg")no-repeat;
+    border-radius:10px ;
+    background-size:cover;
+    /* box-shadow: 0px 0px 10px 2px #ccc; */
+    /* border: 1px solid red; */
+}
+.Banner3Mid .Item3 p{
+    padding: 10px;
+}
+
+.Banner3Mid .Item3  .btn{
+    text-align: end;
+    padding: 10px;
+    /* border: 1px solid yellow; */
+}
+.Banner3Mid .Item3  .btn button{
+    padding: 10px 30px;
+    border: none;
+    background-color: #76C7C0 ;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.Banner3Mid .Item3  .btn button:hover{
+    color:white;
+    transition: 2s;
+}
+
+/* ----------------------------------ends items---------------------------------- */
+
+.Banner4{
+width: 100%;
+}
+.Banner4 h2{
+    font-weight: 400;
+    font-size: 20px;
+    color: red;
+    text-align: center;
+    padding: 20px 0px;
+     margin: 20px 0px;
+}
+.Banner4Mid{
+    max-width: 1170px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid blue; */
+    gap: 20px;
+}
+
+.Banner4Mid .Box{
+    flex-basis: 50%;
+    /* border: 1px solid red; */
+  box-shadow: 0px 0px 10px 5px #ccc;
+  border-radius:10px ;
+}
+.Banner4Mid .Box figure{
+    text-align: center;
+}
+.Banner4Mid .Box div p{
+    padding: 10px;
+     font-size:18px;
+}
+
+.Banner5{
+width: 100%;
+margin-top: 100px;
+}
+.Banner5 h2{
+    font-weight: 400;
+    font-size: 20px;
+    color: red;
+    text-align: center;
+    padding: 20px 0px;
+    margin: 20px 0px;
+}
+.Banner5Mid{
+    max-width: 1170px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    /* border: 1px solid blue; */
+    gap: 20px;
+}
+.Banner5Mid .Box{
+    flex-basis: 50%;
+    /* border: 1px solid red; */
+  box-shadow: 0px 0px 10px 5px #ccc;
+  border-radius:10px ;
+}
+.Banner5Mid .Box figure{
+    text-align: center;
+}
+.Banner5Mid .Box div p{
+    padding: 20px;
+    font-size:18px;
+}
+.Banner6{
+    width: 100%;
+    background-color:#f3f3f3;
+    margin-top:100px;
+}
+.Banner6Mid{
+max-width: 1170px;
+margin: auto;
+/* border: 1px solid red; */
+}
+.Banner6 h1{
+    font-weight:800;
+    font-size:30px;
+    color: red;
+    text-align: center;
+    padding: 20px 0px;
+}
+.Banner6Mid p{
+    padding: 20px;
+    font-size: 18px;
+}
+
+.ListMid{
+max-width: 1170px;
+margin:auto;
+/* border: 1px solid red; */
+display: flex;
+gap:20px;
+}
+.ListMid .Items1{
+    flex-basis: 20%;
+    /* border: 1px solid red; */
+}
+.ListMid .Items1 h2{
+    font-size:20px;
+    font-weight: 400;
+    margin:20px;
+    border-bottom: 2px solid purple;
+    color: grey;
+   /* padding: 10px 0px; */
+   text-align:start;
+   text-transform: uppercase;
+}
+
+ .ListMid .Items1 ul{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+ }
+.ListMid .Items1 ul li{
+    padding: 10px;
+    font-weight: 500;
+}
+.ListMid .Items1 ul li i{
+    font-size: 10px;
+    color:black;
+    font-weight: bold;
+   padding-right:10px;
+}
+.ListMid .Items1 ul li a{
+    color: grey;
+}
+.ListMid  .Items1 ul li a:hover{
+    color: red;
+    transition: 2s;
+}
+footer{
+    width: 100%;
+    background-color: #AA0000;
+}
+.footerMid{
+    max-width: 1170px;
+    margin: auto;
+    /* border: 1px solid blue; */
+    display: flex;
+    justify-content: space-around;
+}
+.footerMid .Items{
+    flex-basis:40%;
+}
+.footerMid .Items h3{
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    padding: 10px 20px;
+}
+.footerMid .Items div a i{
+    font-size: 30px;
+    width:50px;
+    height:40px;
+    background-color:black;
+    border-radius: 50%;
+    padding-top:10px;
+    margin: 10px;
+}
+.footerMid .Items div a{
+    color: white;
+}
+.footerMid .Items div a .C:hover{
+    background-color: white;
+    color: blue;
+    
+}
+.footerMid .Items div a .A:hover{
+    background-color: white;
+    color:red;
+    
+}
+.footerMid .Items div a .B:hover{
+    background-color: blue;
+    color:white;
+    
+}
+.footerMid .Items1{
+    flex-basis:60%;
+    /* border: 1px solid blue; */
+}
+.footerMid .Items1 p{
+     padding: 20px;
+     font-size: 17px;
+     color: white;
+}

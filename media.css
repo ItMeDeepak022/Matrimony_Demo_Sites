@@ -1,0 +1,136 @@
+@media  only screen and (min-width:275px) and (max-width:575px){
+    
+    header .btn{
+        top:2px;
+        right:5px;
+        gap:5px;
+    }
+
+    .Banner1 div a{
+    padding:10px 10px;
+    background-color:orangered;color: white;
+    border-radius: 10px;
+}
+    header .btn button:nth-child(1){
+    width: 80px;
+    height: 30px;
+    font-size: 10px;
+    font-weight: 100;
+    top: 3px;
+}
+header .btn button:nth-child(2){
+    padding:10px 30px;font-weight:200;font-size: 12px;
+}
+    .Banner1Mid{
+        flex-direction: column;
+    }
+    .Banner1Mid .Items{
+        margin:15px;
+        box-shadow: 0px 0px 10px 2px #ccc;
+        border: none;
+        border-radius: 10px;
+    }
+    .Banner2Mid{
+        flex-direction: column;
+        margin: 10px;
+        gap:30px;
+    }
+   
+    .Relision{
+        margin: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 2px #ccc;
+    
+    }
+    .Banner3Mid{
+        flex-direction: column;
+        margin: 10px;
+        border: none;
+        gap: 20px;
+    }
+     .Banner3Mid .Item {
+    box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px;
+    margin-top: 10px;
+     }
+
+     
+    .Banner3Mid .Item figure{
+     width:calc(100% - 5px );
+     margin:5px auto;
+    border-radius:10px ;
+    background-size: cover;
+  /* border: 1px solid red; */
+    
+}
+.Banner3Mid .Item2 {
+    box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px;
+    margin-top: 10px;
+     }
+
+     
+    .Banner3Mid .Item2 figure{
+     width:90%;
+     margin:5px auto;
+    border-radius:10px ;
+    background-size: cover;
+  /* border: 1px solid red; */
+    
+}
+
+.Banner3Mid .Item3 {
+    box-shadow: 0px 0px 10px 2px #ccc;
+    border-radius: 10px;
+    margin-top: 10px;
+     }
+
+     
+    .Banner3Mid .Item3 figure{
+     width:calc(100% - 5px );
+     margin:5px auto;
+    border-radius:10px ;
+    background-size: cover;
+  /* border: 1px solid red; */
+    
+}
+.Banner4Mid{
+    flex-direction: column;
+    margin: 10px;
+}
+
+.Banner5Mid{
+    flex-direction: column;
+    margin: 10px;
+}
+.Banner5Mid .Box figure{
+    width: 100%;
+}
+.Banner5Mid .Box figure img{
+    width: 100%;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+.ListMid .Items1 ul{
+    gap:12px;
+ }
+ .ListMid .Items1 ul li{
+    padding: 0px;
+    font-weight: 500;
+}
+.ListMid{
+    flex-direction: column;
+    gap: 30px;
+    margin: 10px;
+}
+.footerMid{
+    flex-direction: column;
+}
+.footerMid .Items div{
+    text-align: center;
+}
+
+
+
+
+}
